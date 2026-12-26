@@ -3,60 +3,62 @@ package com.example.numbersix;
 import java.io.Serializable;
 
 public class Outfit implements Serializable {
-    private String type;
-    private int size;
+    private String id;
+    private String name;
+    private String category;
+    private String storeBrand;
     private String color;
+    private String imageUrl;
 
-    public void setCountry(String country) {
-        this.country = country;
+    public void setId(String id) {
+        this.id = id;
     }
 
-    public void setType(String type) {
-        this.type = type;
+    public void setName(String name) {
+        this.name = name;
     }
 
-    public void setSize(int size) {
-        this.size = size;
+    public void setCategory(String category) {
+        this.category = category;
     }
 
     public void setColor(String color) {
         this.color = color;
     }
+    public void setImageUrl(String imageUrl) {this.imageUrl=imageUrl;}
 
-    public void setStyle(String style) {
-        this.style = style;
+    public void setStoreBrand(String storeBrand) {
+        this.storeBrand = storeBrand;
     }
 
-    private String country;
-
-    public String getStyle() {
-        return style;
+    public String getId() {
+        return id;
     }
 
-    public String getCountry() {
-        return country;
+    public String getName() {
+        return name;
     }
 
     public String getColor() {
         return color;
     }
 
-    public int getSize() {
-        return size;
+    public String getCategory() {
+        return category;
     }
 
-    public String getType() {
-        return type;
+    public String getStoreBrand() {
+        return storeBrand;
     }
-
-    private String style;
+    public String getImageUrl(){return imageUrl;}
     public Outfit(){}
-        public Outfit(String type, int size, String color, String country, String style){
-            this.type=type;
-            this.size=size;
+        public Outfit(String id, String name, String color, String category, String storeBrand, String imageUrl){
+            this.id=id;
+            this.name=name;
             this.color=color;
-            this.country=country;
-            this.style=style;
+            this.category=category;
+            this.storeBrand=storeBrand;
+            this.imageUrl=imageUrl;
         }
 
 
